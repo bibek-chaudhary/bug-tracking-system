@@ -51,8 +51,7 @@ const RegisterPage: React.FC = () => {
         onError: (err: any) => {
           console.error("Registration failed:", err);
           toast.error(
-            err?.response?.data?.message ||
-              "Registration failed. Please try again.",
+            err,
           );
         },
       },

@@ -62,8 +62,7 @@ public class ExceptionHandlingMiddleware
             default:
                 response.StatusCode = (int)HttpStatusCode.InternalServerError;
                 error.StatusCode = response.StatusCode;
-                error.Message = "An unexpected error occurred.";
-                error.Details = exception.Message; 
+                error.Message = exception.Message;
                 break;
         }
 
