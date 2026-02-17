@@ -35,7 +35,7 @@ const ReportBugPage: React.FC = () => {
 
       navigate("/");
     } catch (err: any) {
-      setError(err?.response?.data?.message || "Failed to submit bug");
+      setError(err);
     }
   };
 

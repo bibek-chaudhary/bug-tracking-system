@@ -18,7 +18,7 @@ api.interceptors.request.use((config) => {
 api.interceptors.response.use(
   (response) => response,
   (error) => {
-    const message = error.response?.data?.message || "Something went wrong";
+    const message = error.response?.data?.Message ?? "Something went wrong";
     return Promise.reject(message);
   },
 );

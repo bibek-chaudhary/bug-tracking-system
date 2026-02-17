@@ -1,5 +1,5 @@
 import { useState } from "react";
-import {  Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { useLoginMutation } from "../hooks/useAuthMutations";
 import toast from "react-hot-toast";
 
@@ -47,9 +47,8 @@ const LoginPage: React.FC = () => {
           }
         },
         onError: (err: any) => {
-          console.error("Login failed", err);
           toast.error(
-            err?.response?.data?.message || "Login failed. Please try again.",
+            err
           );
         },
       },
